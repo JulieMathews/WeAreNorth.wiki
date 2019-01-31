@@ -10,7 +10,8 @@ The purpose in creating a button to 'initiate' the process is to ensure that use
 
 This is the view accessible after the default landing page experience. This should/could live on a different page, such as: "https://[subdomain].github.com/create"
 It gives the user the ability to configure a destination as well as a desired arrival time.
-USER STORY: "As a busy mom, I want to calculate the latest possible time that I can wake up but still attend to my family/partner/etc. needs AND still arrive to work on time, given traffic patterns and weather contingencies."
+
+>USER STORY: "As a busy mom, I want to calculate the latest possible time that I can wake up but still attend to my family/partner/etc. needs AND still arrive to work on time, given traffic patterns and weather contingencies."
 
 **Layout 3:**
 
