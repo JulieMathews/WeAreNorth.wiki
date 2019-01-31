@@ -5,3 +5,4 @@ The below are the parameters of the Project 1 scope:
 - The authors of this team -- Julie, Sonja, Ben and Tammy -- will design, code and deliver this project.
 - The project name is "Rise and Shine".
 - The full application scope (for areas of future development) can be found in the Product Requirements Document.
+
